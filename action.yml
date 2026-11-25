@@ -124,7 +124,7 @@ runs:
     - name: Resolve and evaluate with Claude
       id: claude
       if: steps.prepare.outputs.claude_needed == 'true' && inputs.dry-run != 'true'
-      uses: anthropics/claude-code-action@d535f5172dec02b204866b393d6b20b9b2aaf98d # v1.0.266
+      uses: anthropics/claude-code-action@eb56b6666facdbd501035f4a0269d8caee2e7a8b # v1.0.289
       with:
         anthropic_api_key: ${{ steps.auth.outputs.api-key }}
         claude_code_oauth_token: ${{ steps.auth.outputs.oauth-token }}
