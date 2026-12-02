@@ -5,6 +5,21 @@ All notable changes to this project will be documented in this file.
 The format is based on [Keep a Changelog](https://keepachangelog.com/en/1.1.0/),
 and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0.html).
 
+Entries are drafted with LLM assistance via [Chagent](https://github.com/kitschpatrol/chagent).
+
+## [1.1.2] - 2026-12-02
+
+### Fixed
+
+- Update the bundled `anthropics/claude-code-action` from v1.0.266 to v1.0.291, bringing Claude Code to 2.1.333 and fixing revocation of the GitHub App token minted for the Claude session.
+
+### Maintenance
+
+- Backfill the changelog and generate future entries with `@kitschpatrol/chagent` ^0.9.0 during `pnpm release`. Update `kitschpatrol/github-action-release-changelog` to v3.0.0 for GitHub release notes.
+- Update the GitHub release publishing action `kitschpatrol/github-action-release` from v3.0.3 to v3.0.5.
+- Update pnpm from 12.16.1 to 12.25.1 and `@kitschpatrol/shared-config` to ^8.15.0, and remove redundant CSpell configuration.
+- Update `pnpm/action-setup` in the CI and dependency-update workflows, and refresh the actions that sync repository metadata and open dependency-update PRs.
+
 ## [1.1.1] - 2026-11-01
 
 ### Maintenance
@@ -101,3 +116,4 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 [1.0.2]: https://github.com/kitschpatrol/github-action-fork-tender/compare/v1.0.1...v1.0.2
 [1.1.0]: https://github.com/kitschpatrol/github-action-fork-tender/compare/v1.0.2...v1.1.0
 [1.1.1]: https://github.com/kitschpatrol/github-action-fork-tender/compare/v1.1.0...v1.1.1
+[1.1.2]: https://github.com/kitschpatrol/github-action-fork-tender/compare/v1.1.1...v1.1.2
