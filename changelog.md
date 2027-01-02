@@ -7,6 +7,23 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 
 Entries are drafted with LLM assistance via [Chagent](https://github.com/kitschpatrol/chagent).
 
+## [1.1.3] - 2027-01-01
+
+### Documentation
+
+- Add nine examples of forks running Fork Tender to the README, with links to their upstream repositories and brief project descriptions.
+- Remove the deleted `kuma0128/sync-upstream-action` from the related projects comparison.
+
+### Maintenance
+
+- Update the bundled `anthropics/claude-code-action` from v1.0.291 to v1.0.298.
+- Update `@kitschpatrol/chagent` to ^0.11.0 and `kitschpatrol/github-action-release-changelog` to v3.0.1 for release notes.
+- Use `git merge-base --is-ancestor` to verify that release tags are on the default branch before publishing GitHub releases.
+- Update pnpm from 12.25.1 to 12.31.0, migrate the ESLint 10 peer dependency exception to an override, and add scoped overrides to replace deprecated `glob` 10 with ^15.0.0. Remove the `unrs-resolver` build approval and the release-age exemption for `@kitschpatrol/chagent` 0.9.0.
+- Update `@kitschpatrol/shared-config` to ^8.16.0 and pass comma-separated tool names to `--skip` in `pnpm fix` and `pnpm lint` so Prettier no longer treats them as file patterns.
+- Update `actions/setup-node` to v7.2.0 in CI and dependency updates, refresh the actions that sync repository metadata and open dependency-update PRs, and fetch the full Git history in the dependency-update workflow.
+- Refresh the CSpell dictionary for the README examples and extend the license copyright through 2027.
+
 ## [1.1.2] - 2026-12-02
 
 ### Fixed
@@ -117,3 +134,4 @@ Entries are drafted with LLM assistance via [Chagent](https://github.com/kitschp
 [1.1.0]: https://github.com/kitschpatrol/github-action-fork-tender/compare/v1.0.2...v1.1.0
 [1.1.1]: https://github.com/kitschpatrol/github-action-fork-tender/compare/v1.1.0...v1.1.1
 [1.1.2]: https://github.com/kitschpatrol/github-action-fork-tender/compare/v1.1.1...v1.1.2
+[1.1.3]: https://github.com/kitschpatrol/github-action-fork-tender/compare/v1.1.2...v1.1.3
