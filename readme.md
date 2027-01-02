@@ -250,7 +250,6 @@ A few of the author's forks running Fork Tender:
 | [tgymnich/fork-sync](https://github.com/tgymnich/fork-sync)                                         |   470 | yes, via API      | none (API merge fails)                 | no  | yes, and auto-merges | 2024-09-01 |
 | [wei/pull](https://github.com/wei/pull) (GitHub App, not an Action)                                 |  7200 | yes               | labels PR, assigns `conflictReviewers` | no  | yes                  | active     |
 | [exions/merge-upstream](https://github.com/exions/merge-upstream)                                   |    24 | yes               | none                                   | no  | no                   | 2023-11-20 |
-| [kuma0128/sync-upstream-action](https://github.com/kuma0128/sync-upstream-action)                   |     0 | yes               | fails, optional issue                  | no  | yes                  | 2026-01-27 |
 | [FasterApiWeb/fork-shepherd](https://github.com/FasterApiWeb/fork-shepherd)                         |     0 | yes               | opens `sync-conflict` issue            | no  | yes (backports)      | 2026-07-10 |
 | [NeuBlink/syncwright](https://github.com/NeuBlink/syncwright)                                       |     2 | **no**            | Claude resolves, confidence ≥0.7       | yes | no                   | 2025-07-28 |
 | [ghuntley/rizzler](https://github.com/ghuntley/rizzler)                                             |    68 | no                | multi-provider LLM                     | yes | no                   | 2026-04-23 |
